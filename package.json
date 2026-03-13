@@ -1,0 +1,15 @@
+{
+  "name": "spirefall-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node server.js",
+    "xhh:sync": "node tools/xhh-sts2-sync.mjs",
+    "xhh:keepalive": "node tools/xhh-sts2-sync.mjs --keepalive-only",
+    "xhh:receiver": "node tools/json-upload-receiver.mjs",
+    "xhh:check": "node --check tools/xhh-collector-common.mjs && node --check tools/xhh-sts2-sync.mjs && node --check tools/json-upload-receiver.mjs && node --check tools/xhh-extension-fallback/background.js && node --check tools/xhh-extension-fallback/content-script.js && node --check tools/xhh-extension-fallback/injected-page.js && node --check tools/xhh-extension-fallback/options.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.58.2"
+  }
+}

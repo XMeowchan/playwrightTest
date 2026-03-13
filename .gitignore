@@ -1,0 +1,8 @@
+node_modules/
+output/
+.xhh-browser-profile/
+assets/downloads/
+tmp_sts2_*.js
+
+.DS_Store
+Thumbs.db

@@ -1,0 +1,22 @@
+{
+  "steps": [
+    { "buttons": ["left_mouse_button"], "frames": 2, "mouse_x": 274, "mouse_y": 377 },
+    { "buttons": [], "frames": 10 },
+    { "buttons": ["space"], "frames": 2 },
+    { "buttons": [], "frames": 130 },
+    { "buttons": ["left_mouse_button"], "frames": 2, "mouse_x": 521, "mouse_y": 377 },
+    { "buttons": [], "frames": 8 },
+    { "buttons": ["left_mouse_button"], "frames": 2, "mouse_x": 357, "mouse_y": 377 },
+    { "buttons": [], "frames": 8 },
+    { "buttons": ["left_mouse_button"], "frames": 2, "mouse_x": 376, "mouse_y": 377 },
+    { "buttons": [], "frames": 8 },
+    { "buttons": ["space"], "frames": 2 },
+    { "buttons": [], "frames": 140 },
+    { "buttons": ["left_mouse_button"], "frames": 2, "mouse_x": 439, "mouse_y": 377 },
+    { "buttons": [], "frames": 8 },
+    { "buttons": ["left_mouse_button"], "frames": 2, "mouse_x": 211, "mouse_y": 377 },
+    { "buttons": [], "frames": 30 },
+    { "buttons": ["left_mouse_button"], "frames": 2, "mouse_x": 183, "mouse_y": 259 },
+    { "buttons": [], "frames": 90 }
+  ]
+}

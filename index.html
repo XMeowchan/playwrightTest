@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spirefall Demo</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero-copy" aria-hidden="true">
+      <p class="eyebrow">Spirefall Prototype</p>
+      <h1>杀戮尖塔 2 风格战斗 Demo</h1>
+      <p class="subcopy">拖起卡牌，甩向战场；看清敌人意图，拿下奖励，再爬上一层。</p>
+    </section>
+    <section class="play-stage">
+      <canvas id="game-canvas" width="1280" height="720" aria-label="Spirefall gameplay canvas"></canvas>
+      <div class="control-row">
+        <button id="start-btn" class="action-btn action-btn--primary" type="button">开始试炼</button>
+        <button id="restart-btn" class="action-btn" type="button" hidden>重新开始</button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
